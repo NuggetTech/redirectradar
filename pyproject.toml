@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "redirectradar"
+version = "0.1.0"
+description = "Find and triage redirect parameters and behaviors (safe open-redirect hunting helper)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "NuggetTech"}]
+dependencies = ["requests>=2.31"]
+
+[project.scripts]
+redirectradar = "redirectradar.cli:main"
+
+[tool.setuptools]
+packages = ["redirectradar"]
